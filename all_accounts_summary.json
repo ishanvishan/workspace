@@ -1,0 +1,19 @@
+{
+  "analysisDate": "2026-04-10T04:15:01.203Z",
+  "accounts": [
+    {
+      "account": "DtcMamun",
+      "totalTweets": 167,
+      "reachedOld": true,
+      "error": null
+    },
+    {
+      "account": "sypr3me",
+      "error": "page.waitForTimeout: Target page, context or browser has been closed"
+    },
+    {
+      "account": "denohawari",
+      "error": "browser.newContext: Target page, context or browser has been closed"
+    }
+  ]
+}

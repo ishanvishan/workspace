@@ -1,0 +1,29 @@
+{
+  "diary": {
+    "count": 10,
+    "last_ts": "2026-04-14T03:48:52.291651",
+    "last_day": 2,
+    "last_sessions": 1,
+    "last_messages": 65,
+    "last_filename": "day2-2026-04-10-the_form_that_wouldnt_budge.md",
+    "last_latency_s": 22.8,
+    "last_skip": "no_sessions_today"
+  },
+  "compact": {
+    "count": 10,
+    "last_ts": "2026-04-14T03:48:52.571609",
+    "last_invoke": 3,
+    "last_sessions": 1,
+    "last_messages": 69,
+    "last_latency_s": 8.4,
+    "last_model": "k2p5",
+    "last_skip": "stm_hash_unchanged"
+  },
+  "stm": {
+    "count": 4,
+    "last_ts": "2026-04-14T08:48:01.760910",
+    "last_sessions": 1,
+    "last_messages": 69,
+    "last_chars": 8449
+  }
+}
